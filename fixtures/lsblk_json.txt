@@ -1,0 +1,7 @@
+{
+   "blockdevices": [
+      {"name": "nvme0n1", "type": "disk", "size": 512110190592, "rota": false, "tran": "nvme", "model": "Samsung SSD 970 EVO Plus 500GB",
+         "children": [{"name": "nvme0n1p1", "type": "part", "size": 536870912, "rota": false, "tran": null, "model": null}]},
+      {"name": "sda", "type": "disk", "size": 1000204886016, "rota": true, "tran": "sata", "model": "ST1000LM035-1RK172"}
+   ]
+}
